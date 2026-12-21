@@ -64,4 +64,4 @@ Firmware compiles for the Arduino UNO. Calibration and full trajectory tests on 
 - `images/`: robot photos and plots
 
 ## Videos
-Robot tests: 
+Robot tests: https://drive.google.com/drive/folders/18pc0L9AVsQpU3J0AGS5_A8SgH-LCYQKo?usp=sharing
